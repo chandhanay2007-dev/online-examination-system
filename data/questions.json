@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "topic": "Python Programming",
+    "difficulty": "Easy",
+    "question": "Which data type is immutable in Python?",
+    "options": [
+      "List",
+      "Dictionary",
+      "Tuple",
+      "Set"
+    ],
+    "answer": "Tuple",
+    "explanation": "Tuples cannot be modified after creation, unlike lists, dictionaries, and sets."
+  },
+  {
+    "id": 2,
+    "topic": "Python Programming",
+    "difficulty": "Medium",
+    "question": "What is the output of `len({1, 2, 2, 3, 4})` in Python?",
+    "options": [
+      "5",
+      "4",
+      "3",
+      "Error"
+    ],
+    "answer": "4",
+    "explanation": "Sets automatically remove duplicate elements, leaving {1, 2, 3, 4}."
+  },
+  {
+    "id": 3,
+    "topic": "Python Programming",
+    "difficulty": "Hard",
+    "question": "Which decorator is used to define a method that does not receive an implicit first argument?",
+    "options": [
+      "@classmethod",
+      "@staticmethod",
+      "@property",
+      "@abstractmethod"
+    ],
+    "answer": "@staticmethod",
+    "explanation": "A @staticmethod behaves like a plain function inside a class namespace and receives no implicit self or cls."
+  },
+  {
+    "id": 4,
+    "topic": "Data Science",
+    "difficulty": "Easy",
+    "question": "Which library is primarily used for DataFrame manipulation in Python?",
+    "options": [
+      "Matplotlib",
+      "Pandas",
+      "Scikit-learn",
+      "Flask"
+    ],
+    "answer": "Pandas",
+    "explanation": "Pandas provides the DataFrame structure for tabular data cleaning, transformation, and analysis."
+  },
+  {
+    "id": 5,
+    "topic": "Data Science",
+    "difficulty": "Medium",
+    "question": "Which metric is best suited for evaluating a binary classifier on a heavily imbalanced dataset?",
+    "options": [
+      "Accuracy",
+      "F1-Score",
+      "Mean Squared Error",
+      "R-squared"
+    ],
+    "answer": "F1-Score",
+    "explanation": "F1-Score balances precision and recall, avoiding the misleadingly high accuracy of predicting only the majority class."
+  },
+  {
+    "id": 6,
+    "topic": "Data Science",
+    "difficulty": "Hard",
+    "question": "What technique reduces overfitting by randomly dropping neurons during neural network training?",
+    "options": [
+      "Batch Normalization",
+      "Dropout",
+      "Gradient Clipping",
+      "One-Hot Encoding"
+    ],
+    "answer": "Dropout",
+    "explanation": "Dropout randomly deactivates a fraction of neurons each step, forcing the network to learn redundant representations."
+  },
+  {
+    "id": 7,
+    "topic": "SQL & Databases",
+    "difficulty": "Easy",
+    "question": "Which SQL clause is used to filter grouped records after aggregation?",
+    "options": [
+      "WHERE",
+      "HAVING",
+      "ORDER BY",
+      "GROUP BY"
+    ],
+    "answer": "HAVING",
+    "explanation": "WHERE filters rows before grouping, whereas HAVING filters aggregated groups."
+  },
+  {
+    "id": 8,
+    "topic": "SQL & Databases",
+    "difficulty": "Medium",
+    "question": "Which JOIN returns all records from the left table and matched records from the right table?",
+    "options": [
+      "INNER JOIN",
+      "LEFT JOIN",
+      "RIGHT JOIN",
+      "CROSS JOIN"
+    ],
+    "answer": "LEFT JOIN",
+    "explanation": "LEFT JOIN preserves every row from the left table and fills unmatched right-side columns with NULL."
+  },
+  {
+    "id": 9,
+    "topic": "SQL & Databases",
+    "difficulty": "Hard",
+    "question": "Which normal form eliminates transitive dependencies of non-key attributes?",
+    "options": [
+      "1NF",
+      "2NF",
+      "3NF",
+      "BCNF"
+    ],
+    "answer": "3NF",
+    "explanation": "Third Normal Form (3NF) requires that non-key attributes depend only on the primary key, not on other non-key attributes."
+  },
+  {
+    "id": 10,
+    "topic": "Machine Learning",
+    "difficulty": "Easy",
+    "question": "Which of the following is an unsupervised learning algorithm?",
+    "options": [
+      "Linear Regression",
+      "Logistic Regression",
+      "K-Means Clustering",
+      "Random Forest"
+    ],
+    "answer": "K-Means Clustering",
+    "explanation": "K-Means discovers clusters in unlabeled data without target values."
+  },
+  {
+    "id": 11,
+    "topic": "Machine Learning",
+    "difficulty": "Medium",
+    "question": "What does the 'k' represent in k-fold cross-validation?",
+    "options": [
+      "Number of features",
+      "Number of nearest neighbors",
+      "Number of subsets the data is split into",
+      "Learning rate"
+    ],
+    "answer": "Number of subsets the data is split into",
+    "explanation": "The dataset is divided into k equal folds; the model trains on k-1 folds and validates on the remaining fold."
+  },
+  {
+    "id": 12,
+    "topic": "Machine Learning",
+    "difficulty": "Hard",
+    "question": "Which regularization penalty can shrink some feature coefficients to exactly zero?",
+    "options": [
+      "L2 (Ridge)",
+      "L1 (Lasso)",
+      "Entropy",
+      "Gini Impurity"
+    ],
+    "answer": "L1 (Lasso)",
+    "explanation": "L1 regularization adds the absolute value of weights to the loss, promoting sparsity and implicit feature selection."
+  }
+]

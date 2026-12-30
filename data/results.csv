@@ -1,0 +1,7 @@
+attempt_id,student_name,exam_topic,difficulty,score,total,percentage,time_taken_sec,timestamp
+1,Aarav Sharma,All Topics,All,10,12,83.33,245,2026-12-20 10:15:00
+2,Priya Nair,Python Programming,All,3,3,100.00,72,2026-12-21 14:30:00
+3,Rohan Verma,Data Science,All,2,3,66.67,98,2026-12-22 09:45:00
+4,Meera Iyer,SQL & Databases,All,3,3,100.00,84,2026-12-23 16:20:00
+5,Karthik Rao,All Topics,Medium,3,4,75.00,130,2026-12-25 11:10:00
+6,Ananya Patel,Machine Learning,All,2,3,66.67,112,2026-12-27 18:05:00
